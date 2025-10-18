@@ -1,0 +1,137 @@
+.footer {
+  background-color: #15803d; /* Tailwind bg-green-700 */
+  color: white;
+  padding-top: 3rem;
+}
+
+.footer-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .footer-container {
+    padding: 0 3rem;
+  }
+}
+
+.footer-top {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.footer-top h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+  .footer-top h2 {
+    font-size: 2.5rem;
+  }
+}
+
+.footer-top p {
+  max-width: 768px;
+  margin: 0 auto;
+  font-size: 1.125rem;
+  font-weight: 300;
+}
+
+.footer-buttons {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.footer-buttons button {
+  padding: 0.5rem 1.5rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button-dark-green {
+  background-color: #14532d;
+  color: white;
+}
+
+.button-dark-green:hover {
+  background-color: #166534;
+}
+
+.button-yellow {
+  background-color: #facc15;
+  color: black;
+}
+
+.button-yellow:hover {
+  background-color: #fcd34d;
+}
+
+.footer-bottom {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  padding-bottom: 3rem;
+}
+
+@media (min-width: 768px) {
+  .footer-bottom {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.footer-bottom h4 {
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin-bottom: 0.75rem;
+}
+
+.footer-bottom ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-bottom li,
+.footer-bottom p {
+  font-size: 0.875rem;
+  margin-bottom: 0.25rem;
+}
+
+.footer-logo {
+  height: 48px;
+  margin-bottom: 1rem;
+}
+
+.footer-location {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.footer-socials {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-top: 1px solid #22c55e;
+  padding-top: 1.5rem;
+  padding-bottom: 2.5rem;
+}
+
+.footer-socials p {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.footer-icons {
+  display: flex;
+  gap: 1rem;
+  font-size: 1.25rem;
+}

@@ -1,0 +1,49 @@
+.focus-card {
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.focus-card-image {
+  height: 12rem;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.focus-card-title {
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin-bottom: 0.25rem;
+}
+
+.focus-card-subtitle {
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.focus-card-description {
+  font-size: 0.875rem;
+}
+
+.focus-card-button {
+  margin-top: 1rem;
+  align-self: flex-start;
+  background-color: #facc15; /* Tailwind yellow-400 */
+  color: black;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  border: none;
+}
+
+.focus-card-button:hover {
+  background-color: #fbbf24; /* Tailwind yellow-500 */
+}

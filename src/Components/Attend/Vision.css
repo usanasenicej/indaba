@@ -1,0 +1,74 @@
+.vision-section {
+  background-color: white;
+  color: black;
+  padding: 48px 16px;
+}
+
+@media (min-width: 768px) {
+  .vision-section {
+    padding-left: 64px;
+    padding-right: 64px;
+  }
+}
+
+.vision-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-align: center;
+  color: #065f46; /* Tailwind's green-900 */
+  margin-bottom: 3rem;
+}
+
+.vision-content {
+  display: grid;
+  gap: 3rem;
+}
+
+@media (min-width: 768px) {
+  .vision-content {
+    grid-template-columns: repeat(2, 1fr);
+    align-items: start;
+  }
+}
+
+.vision-heading {
+  font-size: 1.75rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+.vision-paragraph {
+  margin-bottom: 1.5rem;
+}
+
+.vision-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.vision-buttons button {
+  padding: 12px 24px;
+  font-weight: bold;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.exhibit-btn {
+  background-color: #16a34a; /* Tailwind's green-600 */
+  color: white;
+}
+
+.exhibit-btn:hover {
+  background-color: #15803d; /* Tailwind's green-700 */
+}
+
+.register-btn {
+  background-color: #facc15; /* Tailwind's yellow-400 */
+  color: black;
+}
+
+.register-btn:hover {
+  background-color: #eab308; /* Tailwind's yellow-500 */
+}
